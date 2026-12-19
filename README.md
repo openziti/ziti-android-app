@@ -1,3 +1,7 @@
+PROJECT IS Archived
+==
+See sample app code [openziti/ziti-sdk-android](https://github.com/openziti/ziti-sdk-android/tree/main/sample) project.
+
 # Ziti Android Quickstart
 
 This is a simple app that demonstrates the use of [the Ziti SDK for Android](https://github.com/openziti/ziti-sdk-android) (Kotlin). You will need the files in [this Git repository](https://github.com/openziti/ziti-android-app).
